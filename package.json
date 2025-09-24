@@ -1,0 +1,13 @@
+{
+  "name": "spojtest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal local C runner (compile and run) with Node backend and static frontend.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["c", "runner", "compile", "node"],
+  "author": "",
+  "license": "MIT"
+}
+

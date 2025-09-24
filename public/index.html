@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="mn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>spojtest — C Runner</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">ST</span>
+          <span class="brand-name">spojtest</span>
+        </div>
+        <button id="open-problems" class="ghost" type="button">Бодлого сонгох</button>
+      </header>
+
+      <main class="workspace">
+        <section class="problem-pane">
+          <header class="problem-header">
+            <div class="problem-meta">
+              <span id="problem-difficulty" class="difficulty easy">Хялбар</span>
+              <span id="problem-id" class="meta">RGB7001</span>
+            </div>
+            <h1 id="problem-title">RGB7001 - 2 тооны нийлбэр</h1>
+            <div class="stats">
+              <span id="problem-time">Ажлын хугацаа: 2с</span>
+              <span id="problem-memory">Санах ой: 256 МБ</span>
+            </div>
+          </header>
+
+          <article id="problem-content" class="problem-content"></article>
+        </section>
+
+        <section class="editor-pane">
+          <div class="editor-toolbar">
+            <div class="toolbar-left">
+              <label for="language">Хэл</label>
+              <select id="language" disabled>
+                <option>C (gcc)</option>
+              </select>
+            </div>
+            <div class="toolbar-right">
+              <label for="timeout">Хугацаа (мс)</label>
+              <input id="timeout" type="number" value="2000" min="1" max="20000" />
+              <button id="run" class="run" type="button">Гүйцэтгэх</button>
+              <button id="submit" class="submit" type="button">Тест ажиллуулах</button>
+            </div>
+          </div>
+
+          <div class="editor-area">
+            <textarea id="code" spellcheck="false"></textarea>
+          </div>
+
+          <details class="custom-input" open>
+            <summary>Гараар оруулах</summary>
+            <textarea id="input" placeholder="Програмын орох өгөгдөл"></textarea>
+          </details>
+
+          <section class="console">
+            <header>Консолын гаралт</header>
+            <pre id="result"></pre>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small>Анхааруулга: орон нутгийн машин дээр тань бинар код ажиллуулна.</small>
+      </footer>
+    </div>
+
+    <div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
+    <aside id="problem-drawer" class="drawer hidden" aria-hidden="true">
+      <div class="drawer-header">
+        <h2>Бодлогууд</h2>
+        <button id="close-drawer" class="ghost small" type="button">✕</button>
+      </div>
+      <div class="drawer-content">
+        <ul id="problem-list" class="problem-list"></ul>
+      </div>
+    </aside>
+    <script src="/problems.js"></script>
+    <script src="/main.js"></script>
+  </body>
+</html>
